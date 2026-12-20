@@ -12,9 +12,10 @@ window.WEDDING_DATA = {
     initials: "A & H",
   },
   eventTitle: "Beegara Outhana Koota",
-  dateISO: "2026-12-27T12:30:00+05:30",
+  dateISO: "2026-12-27T12:00:00+05:30",
   dateLabel: "Sunday, 27 December 2026",
-  timeLabel: "Afternoon",
+  timeLabel: "12:00 PM",
+  bgm: "./editable/assets/bgm.mp3",
   venue: {
     name: "Shishira Resort",
     address: "Kudluru Road, Channapatana Taluk, Bengaluru South",
